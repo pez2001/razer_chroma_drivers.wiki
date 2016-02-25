@@ -1,8 +1,24 @@
 ## Troubleshooting Guide
-Ok before you make an issue saying **Doesn't work** or **Can't compile** or **Install is broken**, make sure you have all the dependencies installed. Running `make install` might fail depending on what Linux distribution you are using (sometimes even just a different version). Run `make` on a clean repository and see if that works, then that means you can't use `make install` and will have to install manually which is totally different than if `make` fails.
+Before opening an issue stating it *doesn't work*, *can't compile* or it's *broken*, please check all dependencies have been installed.
 
-Read other issues, and look at the closed ones as they might have answers before you ask again. If you still cant compile then create an issue with a link to the output of `make` on pastebin.
+Running `make install` might fail depending on what Linux distribution you are using (sometimes even just a different version). Run `make` on a clean repository and see if that works, then that means you can't use `make install` and will have to install manually which is totally different than if `make` fails.
 
+Read other issues, and look at the closed ones as they might have answers before you ask again. If you still can't compile then create an issue with a link to the output of `make` on [Pastebin](http://pastebin.com).
+
+----------------
+
+## Logs
+* Service Log (Upstart/Ubuntu 14.04): `/var/log/upstart/razer_bcd.log`
+* System Log: `/var/log/syslog`
+
+-------------
+
+## Python errors
+> `**ImportError: No module named 'razer'**`
+
+The Python modules are not installed. Please copy them to: `/usr/lib/python3/dist-packages/razer`.
+
+-------------
 ## Resolving Make Error 2
 An error may occur similar to this:
 <pre>:: COMPILING razer kernel modules
