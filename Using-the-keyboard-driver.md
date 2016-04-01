@@ -131,6 +131,15 @@ $ echo -n "0" > set_brightness
 $ echo -n "255" > set_brightness
 ```
 
+## set_logo - Sets the on/off state of the Blade Stealth lid logo (Write only)
+This accepts either a 0 or 1 to disable or enable the LED. No brightness control is available.
+
+Example commands
+```
+$ echo -n "0" > set_logo
+$ echo -n "1" > set_logo
+```
+
 ## set_key_row - Sets colour of keyboard row (Write only)
 This command sets a row on the keyboard. It accepts 22 RGB values and a row index. The first byte should be the row index (0-5) and then 22 RGB values.
 
