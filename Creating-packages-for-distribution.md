@@ -17,7 +17,7 @@ Running `./scripts/build_deb_for_launchpad.sh "14.04"` will build the latest ver
 
 The script will print out at the end the temporary directory it was using, go into that and then there should be  a `.dsc` a `.changes` and a `.build` file amongst others.
 
-Running `dput ppa:terrz/razer razer_1.0-0ubuntu1_source.changes` will push the source file to #Launchpad which will then throw it at their incredibly slow build system. Eventually you will get some packages.
+Running `dput ppa:terrz/razer razer_1.0-0ubuntu1_source.changes` will push the source file to #Launchpad which will then throw it at their incredibly slow build system. Eventually you will get some packages. Even uploading takes half a year to appear!
 
 --------
 
