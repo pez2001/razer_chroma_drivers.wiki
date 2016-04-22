@@ -1,6 +1,11 @@
 # Keyboard Driver
 Inside the folder of the device binded to the driver there will be some of the following files (some should disappear if they are not supported by the keyboard when we get multi-keyboard support). For all the example commands shown you need to be **root** to run them.
 
+**Example of the device path:**
+
+    /sys/bus/hid/drivers/razerkbd/<DEVICE ID>/
+
+
 ## device_type - Device Type (Read only)
 This file doesn't accept being written to but when it is read it will output a string identifying the type of device it is. I though using this would be easier than remembering the USB vender/product IDs.
 
