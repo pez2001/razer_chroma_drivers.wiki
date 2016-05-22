@@ -3,7 +3,7 @@ Before opening an issue stating it *doesn't work*, *can't compile* or it's *brok
 
 Running `make install` might fail depending on what Linux distribution you are using (sometimes even just a different version). Run `make` on a clean repository and see if that works, then that means you can't use `make install` and will have to install manually which is totally different than if `make` fails.
 
-Read other issues, and look at the closed ones as they might have answers before you ask again. If you still can't compile then create an issue with a link to the output of `make` on [Pastebin](http://pastebin.com).
+Read other issues, and look at the **closed** ones as they might have answers before you ask again. If you still can't compile then create an issue with a link to the output of `make` on **[Pastebin](http://pastebin.com)**.
 
 ----------------
 
