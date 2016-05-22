@@ -1,7 +1,7 @@
 # Table of Contents
-* [Ubuntu 14.04, 14.10 Installation](#Ubuntu-1404-1410-Installation)
-* [Ubuntu 15.04+ / Debian Installation](#Ubuntu-1504--Debian-Installation)
-* [Manual Installation](#Manual-Installation)
+* [Ubuntu 14.04, 14.10 Installation](#ubuntu-1404-1410-installation)
+* [Ubuntu 15.04+ / Debian Installation](#ubuntu-1504--debian-installation)
+* [Manual Installation](#manual-installation)
 
 # Introduction
 Eventually there will be pre-built Debian packages to install but for now you'll have to make them yourself.
