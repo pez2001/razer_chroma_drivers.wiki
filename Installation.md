@@ -6,6 +6,10 @@
 # Introduction
 Eventually there will be pre-built Debian packages to install but for now you'll have to make them yourself.
 
+Use the packages if you can they have many benefits like:
+ * Keeps track of all the installed files.
+ * Simplifies the removal of the driver and daemon later.
+ * Registers with DKMS (Dynamic Kernel Module Support) - this recompiles the driver whenever a new kernel is installed.
 
 # Ubuntu 14.04, 14.10 Installation
 Ubuntu 14.04 LTS and 14.10 uses [Upstart](http://upstart.ubuntu.com/), an event-based init system replacement (later to be replaced by systemd.
@@ -34,13 +38,13 @@ dpkg-name: info: moved 'tmp.94GVpsCpjp.deb' to '/tmp/razer-chroma-driver_1.0.0_a
 ```
 The package has been build, to install it run the following, replacing the path with the one specified by the command above.
 ```
-dpkg -i /tmp/razer-chroma-driver_1.0.0_amd64.deb
+sudo dpkg -i /tmp/razer-chroma-driver_1.0.0_amd64.deb
 ```
 If `dpkg` complains about dependencies, try running `apt-get install -f`, this should install all dependencies. Once the file is installed and all of its dependencies are met then a **reboot** is needed.
 
 To remove the driver you can run
 ```
-dpkg -r razer_chroma_driver
+sudo dpkg -r razer-chroma-driver
 ```
 
 # Ubuntu 15.04+ / Debian Installation
@@ -70,13 +74,13 @@ dpkg-name: info: moved 'tmp.94GVpsCpjp.deb' to '/tmp/razer-chroma-driver_1.0.0_a
 ```
 The package has been build, to install it run the following, replacing the path with the one specified by the command above.
 ```
-dpkg -i /tmp/razer-chroma-driver_1.0.0_amd64.deb
+sudo dpkg -i /tmp/razer-chroma-driver_1.0.0_amd64.deb
 ```
 If `dpkg` complains about dependencies, try running `apt-get install -f`, this should install all dependencies. Once the file is installed and all of its dependencies are met then a **reboot** is needed.
 
 To remove the driver you can run
 ```
-dpkg -r razer_chroma_driver
+sudo dpkg -r razer-chroma-driver
 ```
 
 
@@ -100,3 +104,10 @@ Now **reboot** and you should be done. To uninstall the driver and daemon run th
 ```
 sudo make uninstall
 ```
+
+# Updating the driver
+To update the driver to the latest version (eventually apt-get update/upgrade will work :wink:) you will need to  remove the currently installed driver using whatever method is relevant. Then you'll need to pull down the latest changes from the repository.
+```
+git pull --all
+```
+Once you have the latest changes you just install the driver just how it was done previously.
