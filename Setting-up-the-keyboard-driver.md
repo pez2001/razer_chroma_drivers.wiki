@@ -1,5 +1,5 @@
 # Installing the keyboard driver
-**Attention** If using Ubuntu or Debain I would recommend using the scripts that generate the .deb packages as they do some extra clever things like set up automatically rebuilding the driver when the kernel changes.
+**Attention** If using Ubuntu or Debian I would recommend using the scripts that generate the .deb packages as they do some extra clever things like set up automatically rebuilding the driver when the kernel changes.
 
 Once the kernel driver has been compiled you should have a `razerkbd.ko` inside the `driver` directory, this must be moved to `/lib/modules/$(shell uname -r)/kernel/drivers/usb/misc`. That directory will expand to the current USB misc directory for the active kernel.
 
