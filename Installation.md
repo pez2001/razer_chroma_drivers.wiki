@@ -38,6 +38,10 @@ dpkg -i /tmp/razer-chroma-driver_1.0.0_amd64.deb
 ```
 If `dpkg` complains about dependencies, try running `apt-get install -f`, this should install all dependencies. Once the file is installed and all of its dependencies are met then a **reboot** is needed.
 
+To remove the driver you can run
+```
+dpkg -r razer_chroma_driver
+```
 
 # Ubuntu 15.04+ / Debian Installation
 Debian and Ubuntu 15.04 onwards uses [systemd](https://en.wikipedia.org/wiki/Systemd), a new init replacement which many major Linux distributions are like RedHat, Fedora etc....
@@ -70,6 +74,10 @@ dpkg -i /tmp/razer-chroma-driver_1.0.0_amd64.deb
 ```
 If `dpkg` complains about dependencies, try running `apt-get install -f`, this should install all dependencies. Once the file is installed and all of its dependencies are met then a **reboot** is needed.
 
+To remove the driver you can run
+```
+dpkg -r razer_chroma_driver
+```
 
 
 # Manual Installation
