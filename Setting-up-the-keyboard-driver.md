@@ -47,12 +47,16 @@ lrwxrwxrwx 1 root root 0 Nov 28 22:12 0003:E0FF:0005.0004
 lrwxrwxrwx 1 root root 0 Nov 28 22:12 0003:E0FF:0005.0005
 ```
 
-The Razer BlackWidow Chromas USB ID is `1532:0203` so there are 3 options you need the one that represents itself as a mouse device (that one accepts control messages). There are many ways to do this, I use `udev`.
+The Razer BlackWidow Chromas USB ID is `1532:0203` so there are 3 options (aka 3 interfaces) you need the one that represents itself as a mouse device (that one accepts control messages). There are many ways to do this, I use `udev`. 
+
+You can run `lsusb -v -d 1532:0203`, this will list all USB interfaces on the device, for a keyboard there will be 2 keyboard interfaces (00 and 01) and a mouse interface (02), your looking for the mouse one (lines starting with `bInterfaceProtocol` and `bInterfaceNumber` are the ones of interest). 
+
+After looking at `lsusb` you've found that we are after interface `02`, you can use the following udev snippet to get a device's interface number.
 
 ```
-$ udevadm info /sys/bus/hid/devices/0003:1532:0203.0050 | grep ID_USB_INTERFACE_NUM
+$ udevadm info -a /sys/bus/hid/devices/0003:1532:0203.0050 | grep bInterfaceNumber
 
-E: ID_USB_INTERFACE_NUM=02
+    ATTRS{bInterfaceNumber}=="02"
 ```
 As you can see I passed into the path `/sys/bus/hid/devices/0003:1532:0203.0050` which is the 3rd entry in the list to `udev` and grepped. Your looking for the 2nd interface number (Should be that for the BlackWidow Ultimates too).
 
