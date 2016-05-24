@@ -7,11 +7,6 @@
 * Restructure layout.
 * Package for RPM.
 
-### v0.1.1
-* Chroma GUI Support for multiple devices.
-
 ### Undecided
-* Integrate a translation framework for the Tray Applet and Chroma GUI.
 * Refined profile format.
-* Set effects for individual keys for profiles.
 * New effect: Ripple.
